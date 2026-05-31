@@ -1,0 +1,105 @@
+{
+  "id": "nvidia",
+  "name": "輝達",
+  "english_name": "NVIDIA",
+  "ticker": "NVDA",
+  "exchange": "NASDAQ",
+  "country": "US",
+  "description": "全球最大 GPU 設計公司，主導 AI 運算晶片市場",
+  "supply_chain": {
+    "upstream": [
+      {
+        "category": "晶圓代工",
+        "description": "將晶片設計圖轉化為實體晶片",
+        "companies": [
+          { "id": "tsmc", "name": "台灣積體電路", "english_name": "TSMC", "ticker": "2330", "exchange": "TWSE", "country": "TW", "description": "全球最先進晶圓代工廠", "role": "製造 H100/B200 GPU，採用 4nm/3nm 製程" },
+          { "id": "samsung_semi", "name": "三星半導體", "english_name": "Samsung Semiconductor", "ticker": "005930", "exchange": "KRX", "country": "KR", "description": "全球第二大晶圓代工廠", "role": "晶圓代工與 AI 製造技術合作" }
+        ]
+      },
+      {
+        "category": "先進封裝與封測",
+        "description": "晶片封裝、測試與品質驗證",
+        "companies": [
+          { "id": "ase", "name": "日月光投控", "english_name": "ASE Group", "ticker": "3711", "exchange": "TWSE", "country": "TW", "description": "全球最大封裝測試廠", "role": "輝達 AI 晶片先進封裝與封測" }
+        ]
+      },
+      {
+        "category": "高頻寬記憶體 HBM",
+        "description": "AI 運算不可或缺的高速記憶體",
+        "companies": [
+          { "id": "skhynix", "name": "SK 海力士", "english_name": "SK Hynix", "ticker": "000660", "exchange": "KRX", "country": "KR", "description": "全球第二大記憶體廠", "role": "H100/H200 主要 HBM 供應商" },
+          { "id": "micron", "name": "美光科技", "english_name": "Micron", "ticker": "MU", "exchange": "NASDAQ", "country": "US", "description": "美國最大記憶體廠", "role": "HBM3E 記憶體供應商" },
+          { "id": "samsung_memory", "name": "三星記憶體", "english_name": "Samsung Memory", "ticker": "005930", "exchange": "KRX", "country": "KR", "description": "全球最大記憶體廠", "role": "HBM 記憶體供應商" }
+        ]
+      },
+      {
+        "category": "關鍵基板與電路板",
+        "description": "GPU 模組與伺服器所需高階基板",
+        "companies": [
+          { "id": "xinxing", "name": "欣興電子", "english_name": "Unimicron", "ticker": "3037", "exchange": "TWSE", "country": "TW", "description": "全球 ABF 載板龍頭", "role": "供應高階 ABF 載板與印刷電路板" },
+          { "id": "yaoh", "name": "燿華電子", "english_name": "Gold Circuit Electronics", "ticker": "2327", "exchange": "TWSE", "country": "TW", "description": "高階電路板製造商", "role": "供應 GPU 板卡用高階印刷電路板" }
+        ]
+      }
+    ],
+    "midstream": [
+      {
+        "category": "AI 伺服器整機代工",
+        "description": "GPU 伺服器系統組裝與整合",
+        "companies": [
+          { "id": "foxconn", "name": "鴻海精密", "english_name": "Foxconn", "ticker": "2317", "exchange": "TWSE", "country": "TW", "description": "全球最大電子代工廠", "role": "GB200 GPU 模組、交換器板、機櫃系統最大供應商" },
+          { "id": "wistron", "name": "緯創資通", "english_name": "Wistron", "ticker": "3231", "exchange": "TWSE", "country": "TW", "description": "全球大型伺服器代工廠", "role": "H100/B100 GPU 基板與前段模組製造" },
+          { "id": "pegatron", "name": "和碩聯合", "english_name": "Pegatron", "ticker": "4938", "exchange": "TWSE", "country": "TW", "description": "大型電子代工廠", "role": "GB200 NVL36 機櫃組裝" },
+          { "id": "compal", "name": "仁寶電腦", "english_name": "Compal", "ticker": "2324", "exchange": "TWSE", "country": "TW", "description": "大型伺服器代工廠", "role": "AI 伺服器 L10 組裝與測試" },
+          { "id": "quanta", "name": "廣達電腦", "english_name": "Quanta", "ticker": "2382", "exchange": "TWSE", "country": "TW", "description": "全球大型伺服器品牌代工廠", "role": "AI 伺服器系統整合與韌體管理" },
+          { "id": "wiwynn", "name": "緯穎科技", "english_name": "Wiwynn", "ticker": "6669", "exchange": "TWSE", "country": "TW", "description": "雲端伺服器設計製造廠", "role": "AI 伺服器系統管理軟體整合" }
+        ]
+      },
+      {
+        "category": "散熱系統",
+        "description": "AI 伺服器氣冷與液冷散熱",
+        "companies": [
+          { "id": "auras", "name": "雙鴻科技", "english_name": "Auras Technology", "ticker": "3324", "exchange": "TWSE", "country": "TW", "description": "液冷散熱專業廠", "role": "液冷板、CDU、分歧管等完整液冷方案" },
+          { "id": "avc", "name": "奇鋐科技", "english_name": "Asia Vital Components", "ticker": "3017", "exchange": "TWSE", "country": "TW", "description": "散熱模組大廠", "role": "微通道液冷板與風扇模組" },
+          { "id": "delta", "name": "台達電子", "english_name": "Delta Electronics", "ticker": "2308", "exchange": "TWSE", "country": "TW", "description": "全球電源與散熱龍頭", "role": "AI 伺服器風扇到液冷一條龍散熱方案" }
+        ]
+      },
+      {
+        "category": "電源管理",
+        "description": "AI 伺服器高瓦數電源供應",
+        "companies": [
+          { "id": "delta_power", "name": "台達電子", "english_name": "Delta Electronics", "ticker": "2308", "exchange": "TWSE", "country": "TW", "description": "全球電源供應器龍頭", "role": "AI 伺服器高瓦數電源與 HVDC 架構" },
+          { "id": "liteon", "name": "光寶科技", "english_name": "Lite-On Technology", "ticker": "2301", "exchange": "TWSE", "country": "TW", "description": "電源系統製造大廠", "role": "NVIDIA MGX 機架電源系統" }
+        ]
+      },
+      {
+        "category": "高速線材與連接器",
+        "description": "GPU 伺服器內高速傳輸連接",
+        "companies": [
+          { "id": "bizlink", "name": "貿聯-KY", "english_name": "Bizlink", "ticker": "3665", "exchange": "TWSE", "country": "TW", "description": "高速線束大廠", "role": "AI 伺服器高速傳輸線與電源匯流排" },
+          { "id": "nextronics", "name": "宏致科技", "english_name": "Nextronics Engineering", "ticker": "3605", "exchange": "TWSE", "country": "TW", "description": "高速連接器廠", "role": "高速連接器與線材，量產擴產中" },
+          { "id": "lotes", "name": "嘉澤科技", "english_name": "Lotes", "ticker": "3533", "exchange": "TWSE", "country": "TW", "description": "高速連接器廠", "role": "高效運算系統連接器與傳輸線" },
+          { "id": "bcmcom", "name": "佳必琪", "english_name": "BCM Communication", "ticker": "6197", "exchange": "TWSE", "country": "TW", "description": "高速傳輸線材廠", "role": "800G 高速傳輸線材，精準切入輝達供應鏈" }
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "category": "伺服器品牌與系統整合",
+        "description": "搭載輝達 GPU 的品牌伺服器",
+        "companies": [
+          { "id": "gigabyte", "name": "技嘉科技", "english_name": "Gigabyte", "ticker": "2376", "exchange": "TWSE", "country": "TW", "description": "伺服器品牌大廠", "role": "輝達長期核心夥伴，AI 伺服器產品線最廣" },
+          { "id": "asus", "name": "華碩電腦", "english_name": "ASUS", "ticker": "2357", "exchange": "TWSE", "country": "TW", "description": "伺服器品牌廠", "role": "輝達 MGX 合作夥伴，布局 AI 算力租賃" },
+          { "id": "msi", "name": "微星科技", "english_name": "MSI", "ticker": "2377", "exchange": "TWSE", "country": "TW", "description": "電競轉型 AI 伺服器廠", "role": "新加入 MGX 供應鏈，搶攻企業級 AI 伺服器" }
+        ]
+      },
+      {
+        "category": "工業 AI 與邊緣運算",
+        "description": "將輝達 AI 落地至工廠與邊緣端",
+        "companies": [
+          { "id": "advantech", "name": "研華科技", "english_name": "Advantech", "ticker": "2395", "exchange": "TWSE", "country": "TW", "description": "工業電腦龍頭", "role": "基於 Jetson 平台的 Edge AI 伺服器，落地至工廠與醫療" },
+          { "id": "avermedia", "name": "圓剛科技", "english_name": "AVerMedia", "ticker": "2417", "exchange": "TWSE", "country": "TW", "description": "影像擷取解決方案廠", "role": "NVIDIA Jetson 邊緣 AI 運算盒與工業影像擷取" }
+        ]
+      }
+    ]
+  }
+}

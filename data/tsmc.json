@@ -1,0 +1,80 @@
+{
+  "id": "tsmc",
+  "name": "台灣積體電路",
+  "english_name": "TSMC",
+  "ticker": "2330",
+  "exchange": "TWSE",
+  "country": "TW",
+  "description": "全球最先進晶圓代工廠，掌握 2nm/3nm 等尖端製程技術，同時擁有 CoWoS 先進封裝技術",
+  "supply_chain": {
+    "upstream": [
+      {
+        "category": "廠務工程與無塵室建廠",
+        "description": "負責晶圓廠無塵室興建與機電統包工程",
+        "companies": [
+          { "id": "hantang", "name": "漢唐集成", "english_name": "Han Tang", "ticker": "2404", "exchange": "TWSE", "country": "TW", "description": "無塵室與機電統包商", "role": "台積電海外建廠核心無塵室與機電統包" },
+          { "id": "ashine", "name": "亞翔工程", "english_name": "Ashine", "ticker": "6139", "exchange": "TWSE", "country": "TW", "description": "建廠工程承攬商", "role": "承攬多項建廠工程，受惠全球擴廠計畫" },
+          { "id": "fansun", "name": "帆宣系統", "english_name": "Fansun", "ticker": "6196", "exchange": "TWSE", "country": "TW", "description": "無塵室與機電整合工程廠", "role": "主攻海外無塵室與機電整合工程" },
+          { "id": "yankee", "name": "洋基工程", "english_name": "Yankee Engineering", "ticker": "6785", "exchange": "TWSE", "country": "TW", "description": "高階無塵室系統整合商", "role": "高階無塵室與機電系統整合" },
+          { "id": "shenghui", "name": "聖暉工程", "english_name": "Shenghui", "ticker": "5536", "exchange": "TWSE", "country": "TW", "description": "機電系統整合商", "role": "高階機電系統整合工程" },
+          { "id": "zhaolink", "name": "兆聯實業", "english_name": "Zhaolink", "ticker": "6944", "exchange": "TWSE", "country": "TW", "description": "工業廢水處理廠", "role": "廠區工業廢水處理與再生水系統" }
+        ]
+      },
+      {
+        "category": "半導體前段設備",
+        "description": "晶圓製造微影、蝕刻、傳送及自動化精密設備",
+        "companies": [
+          { "id": "asml", "name": "艾司摩爾", "english_name": "ASML", "ticker": "ASML", "exchange": "NASDAQ", "country": "NL", "description": "全球唯一 EUV 微影設備供應商", "role": "供應最關鍵的 EUV 極紫外光微影設備" },
+          { "id": "amat", "name": "應用材料", "english_name": "Applied Materials", "ticker": "AMAT", "exchange": "NASDAQ", "country": "US", "description": "全球最大半導體設備廠", "role": "關鍵前段製程設備供應商" },
+          { "id": "kla", "name": "科磊", "english_name": "KLA Corporation", "ticker": "KLAC", "exchange": "NASDAQ", "country": "US", "description": "半導體製程檢測設備龍頭", "role": "前段製程檢測設備供應商" },
+          { "id": "jingding", "name": "京鼎精密", "english_name": "Scientech", "ticker": "3413", "exchange": "TWSE", "country": "TW", "description": "鴻海集團旗下前段設備廠", "role": "前段關鍵模組及系統整合" },
+          { "id": "gudeng", "name": "家登精密", "english_name": "Gudeng Precision", "ticker": "3680", "exchange": "TWSE", "country": "TW", "description": "EUV Pod 全球龍頭", "role": "全球光罩傳送盒（EUV Pod）指標性供應商" },
+          { "id": "mirle", "name": "盟立自動化", "english_name": "Mirle Automation", "ticker": "2464", "exchange": "TWSE", "country": "TW", "description": "半導體搬運自動化廠", "role": "晶圓廠內部搬運與自動化立體倉儲系統" }
+        ]
+      },
+      {
+        "category": "半導體材料與特用化學品",
+        "description": "矽晶圓、研磨耗材及關鍵特用化學氣體",
+        "companies": [
+          { "id": "chinasand", "name": "中砂", "english_name": "China Abrasive", "ticker": "1560", "exchange": "TWSE", "country": "TW", "description": "再生晶圓與鑽石碟供應商", "role": "供應再生晶圓與鑽石碟，2nm 製程市占率高" },
+          { "id": "sunrise", "name": "昇陽半導體", "english_name": "Sunrise Memory", "ticker": "8028", "exchange": "TWSE", "country": "TW", "description": "再生晶圓全球龍頭", "role": "切入台積電 A16 等先進製程再生晶圓供應" },
+          { "id": "pnm", "name": "新應材", "english_name": "PNM", "ticker": "3549", "exchange": "TWSE", "country": "TW", "description": "特用化學品廠", "role": "供應先進製程與黃光微影特用化學品" },
+          { "id": "daxing", "name": "達興材料", "english_name": "Daxing Materials", "ticker": "5234", "exchange": "TWSE", "country": "TW", "description": "特用化學品廠", "role": "供應黃光微影所需特用化學品" },
+          { "id": "twsc", "name": "台特化", "english_name": "TWSC", "ticker": "6590", "exchange": "TWSE", "country": "TW", "description": "電子級特殊氣體廠", "role": "供應高純度電子級特殊製程氣體" },
+          { "id": "shengyi", "name": "勝一化工", "english_name": "Shengyi Chemical", "ticker": "1773", "exchange": "TWSE", "country": "TW", "description": "電子化學品廠", "role": "提供製程所需電子級清洗液與溶劑" }
+        ]
+      },
+      {
+        "category": "CoWoS 先進封裝設備",
+        "description": "AI 晶片需求帶動 CoWoS 先進封裝後段設備擴產",
+        "companies": [
+          { "id": "horng_shen", "name": "弘塑科技", "english_name": "Horng Shen", "ticker": "3131", "exchange": "TWSE", "country": "TW", "description": "濕製程設備廠", "role": "CoWoS 製程自動清洗機、蝕刻機等濕製程設備" },
+          { "id": "xinyun", "name": "辛耘企業", "english_name": "Xinyun", "ticker": "3583", "exchange": "TWSE", "country": "TW", "description": "濕製程設備廠", "role": "CoWoS 製程關鍵濕製程設備" },
+          { "id": "wanrun", "name": "萬潤科技", "english_name": "Wanrun", "ticker": "6187", "exchange": "TWSE", "country": "TW", "description": "後段封裝設備廠", "role": "先進封裝點膠機、點檢機等關鍵後段設備" },
+          { "id": "junhao", "name": "均豪精密", "english_name": "Junhao", "ticker": "5443", "exchange": "TWSE", "country": "TW", "description": "封裝精密設備廠", "role": "後段封裝精密微縮與檢測設備" },
+          { "id": "zhisheng", "name": "志聖工業", "english_name": "Zhisheng", "ticker": "2467", "exchange": "TWSE", "country": "TW", "description": "封裝烘烤設備廠", "role": "後段封裝烘烤與檢測設備" },
+          { "id": "kyec", "name": "京元電子", "english_name": "KYEC", "ticker": "2449", "exchange": "TWSE", "country": "TW", "description": "晶圓測試專業廠", "role": "台積電長期晶圓測試與後段專業測試夥伴" }
+        ]
+      },
+      {
+        "category": "CoWoS 先進封裝材料",
+        "description": "CoWoS 封裝所需基板、載板與凸塊材料",
+        "companies": [
+          { "id": "namao", "name": "南茂科技", "english_name": "Chipbond Technology", "ticker": "8150", "exchange": "TWSE", "country": "TW", "description": "晶圓凸塊服務廠", "role": "提供 CoWoS 封裝所需晶圓凸塊（Bumping）服務" },
+          { "id": "chipmos", "name": "頎邦科技", "english_name": "Chipmos", "ticker": "6669", "exchange": "TWSE", "country": "TW", "description": "覆晶封裝基板廠", "role": "供應 CoWoS 覆晶封裝基板" },
+          { "id": "xinxing", "name": "欣興電子", "english_name": "Unimicron", "ticker": "3037", "exchange": "TWSE", "country": "TW", "description": "ABF 載板全球龍頭", "role": "供應 CoWoS 高階 ABF 載板" },
+          { "id": "nanya_pcb", "name": "南亞電路板", "english_name": "Nanya PCB", "ticker": "8046", "exchange": "TWSE", "country": "TW", "description": "ABF 載板廠", "role": "供應 CoWoS 封裝用 ABF 載板" }
+        ]
+      }
+    ],
+    "midstream": [],
+    "downstream": [],
+    "key_customers": [
+      { "id": "nvidia_c", "name": "輝達", "english_name": "NVIDIA", "ticker": "NVDA", "exchange": "NASDAQ", "country": "US", "relationship": "最大客戶，H100/B200 GPU 全數委託台積電製造" },
+      { "id": "apple_c", "name": "蘋果", "english_name": "Apple", "ticker": "AAPL", "exchange": "NASDAQ", "country": "US", "relationship": "A 系列與 M 系列晶片獨家代工" },
+      { "id": "amd_c", "name": "超微", "english_name": "AMD", "ticker": "AMD", "exchange": "NASDAQ", "country": "US", "relationship": "Zen 系列 CPU 與 Instinct GPU 代工" },
+      { "id": "qualcomm_c", "name": "高通", "english_name": "Qualcomm", "ticker": "QCOM", "exchange": "NASDAQ", "country": "US", "relationship": "Snapdragon 系列行動處理器代工" },
+      { "id": "mediatek_c", "name": "聯發科", "english_name": "MediaTek", "ticker": "2454", "exchange": "TWSE", "country": "TW", "relationship": "Dimensity 系列行動處理器代工" }
+    ]
+  }
+}

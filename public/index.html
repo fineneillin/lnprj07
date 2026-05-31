@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LNPRJ07 · 半導體供應鏈圖</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Home view -->
+    <div id="view-home" class="view">
+      <header class="site-header">
+        <div class="header-inner">
+          <a class="nav-logo" href="https://lnprj.neillin-lct.workers.dev/">
+            <strong>LNPRJ</strong><span>/ 半導體供應鏈圖</span>
+          </a>
+          <h1 class="site-title">半導體供應鏈圖</h1>
+          <p class="site-desc">點擊公司節點查看基本資料，上傳財報即可取得 AI 分析</p>
+        </div>
+      </header>
+      <main class="home-main">
+        <div class="company-grid">
+          <button class="company-card" data-company="tsmc">
+            <div class="card-flag">🇹🇼</div>
+            <div class="card-body">
+              <div class="card-ticker">2330 · TWSE</div>
+              <div class="card-name">台積電</div>
+              <div class="card-name-en">TSMC</div>
+              <div class="card-desc">全球最大晶圓代工廠，先進製程全球領先</div>
+            </div>
+            <div class="card-arrow">→</div>
+          </button>
+          <button class="company-card" data-company="nvidia">
+            <div class="card-flag">🇺🇸</div>
+            <div class="card-body">
+              <div class="card-ticker">NVDA · NASDAQ</div>
+              <div class="card-name">輝達</div>
+              <div class="card-name-en">NVIDIA</div>
+              <div class="card-desc">AI 運算晶片霸主，GPU 及 CUDA 生態系全球第一</div>
+            </div>
+            <div class="card-arrow">→</div>
+          </button>
+        </div>
+      </main>
+    </div>
+
+    <!-- Chain view -->
+    <div id="view-chain" class="view hidden">
+      <header class="chain-header">
+        <div class="header-inner">
+          <a class="nav-logo nav-logo-sm" href="https://lnprj.neillin-lct.workers.dev/"><strong>LNPRJ</strong></a>
+          <button id="btn-back" class="btn-back">← 返回</button>
+          <div class="chain-company-info">
+            <span id="chain-flag" class="chain-flag"></span>
+            <div>
+              <div id="chain-name" class="chain-name"></div>
+              <div id="chain-ticker" class="chain-ticker"></div>
+            </div>
+          </div>
+          <button id="chain-analyze-btn" class="btn-analyze-chain">查看財報分析</button>
+        </div>
+      </header>
+      <main class="chain-main">
+        <div class="chain-grid">
+          <!-- Upstream -->
+          <div class="chain-col" id="col-upstream">
+            <div class="col-header upstream">上游供應商</div>
+            <div id="upstream-content" class="col-content"></div>
+          </div>
+          <!-- Center company / midstream -->
+          <div class="chain-col chain-col-center">
+            <div id="col-header-center" class="col-header center">核心企業</div>
+            <div id="center-content" class="col-content center-content"></div>
+          </div>
+          <!-- Downstream -->
+          <div class="chain-col" id="col-downstream">
+            <div id="col-header-downstream" class="col-header downstream">下游客戶</div>
+            <div id="downstream-content" class="col-content"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Company info panel -->
+  <div id="panel-overlay" class="panel-overlay hidden"></div>
+  <aside id="company-panel" class="company-panel hidden">
+    <button id="panel-close" class="panel-close">✕</button>
+    <div class="panel-inner">
+      <div class="panel-flag" id="panel-flag"></div>
+      <div class="panel-name" id="panel-name"></div>
+      <div class="panel-name-en" id="panel-name-en"></div>
+      <div class="panel-ticker" id="panel-ticker"></div>
+      <p class="panel-desc" id="panel-desc"></p>
+      <div id="panel-role" class="panel-role hidden"></div>
+      <button id="btn-analyze" class="btn-analyze">查看財報分析</button>
+    </div>
+  </aside>
+
+  <!-- Analyze modal -->
+  <div id="analyze-overlay" class="panel-overlay hidden"></div>
+  <div id="analyze-modal" class="analyze-modal hidden">
+    <div class="modal-header">
+      <span id="modal-company-name" class="modal-title"></span>
+      <button id="modal-close" class="panel-close">✕</button>
+    </div>
+    <div class="modal-body">
+      <div id="upload-section">
+        <p class="modal-hint">上傳財報 PDF，Claude 將自動解讀財務數據</p>
+        <div class="stock-code-row">
+          <label class="input-label">股票代碼</label>
+          <input id="stock-code-input" class="stock-code-input" type="text" placeholder="如 2330 或 NVDA">
+        </div>
+        <div class="pdf-grid">
+          <div class="pdf-slot" data-quarter="q1">
+            <div class="pdf-quarter">Q1</div>
+            <label class="pdf-label">
+              <input type="file" accept=".pdf" class="pdf-file-input" data-quarter="q1">
+              <span class="pdf-btn">選擇 PDF</span>
+            </label>
+            <div class="pdf-name"></div>
+          </div>
+          <div class="pdf-slot" data-quarter="q2">
+            <div class="pdf-quarter">Q2</div>
+            <label class="pdf-label">
+              <input type="file" accept=".pdf" class="pdf-file-input" data-quarter="q2">
+              <span class="pdf-btn">選擇 PDF</span>
+            </label>
+            <div class="pdf-name"></div>
+          </div>
+          <div class="pdf-slot" data-quarter="q3">
+            <div class="pdf-quarter">Q3</div>
+            <label class="pdf-label">
+              <input type="file" accept=".pdf" class="pdf-file-input" data-quarter="q3">
+              <span class="pdf-btn">選擇 PDF</span>
+            </label>
+            <div class="pdf-name"></div>
+          </div>
+          <div class="pdf-slot" data-quarter="q4">
+            <div class="pdf-quarter">Q4</div>
+            <label class="pdf-label">
+              <input type="file" accept=".pdf" class="pdf-file-input" data-quarter="q4">
+              <span class="pdf-btn">選擇 PDF</span>
+            </label>
+            <div class="pdf-name"></div>
+          </div>
+        </div>
+        <button id="btn-submit" class="btn-submit">開始分析</button>
+        <div id="error-msg" class="error-msg hidden"></div>
+      </div>
+
+      <div id="loading-section" class="hidden">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">Claude 正在解讀財報中…</p>
+      </div>
+
+      <div id="result-section" class="hidden">
+        <div id="result-content"></div>
+        <button id="btn-reset" class="btn-back" style="margin-top:1.5rem">← 重新分析</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+<script src="https://lnprj.neillin-lct.workers.dev/lnprj-nav.js"></script>
+<script>LNPRJ.init({ current: 7, basePath: '../../' });</script>
+</body>
+</html>
